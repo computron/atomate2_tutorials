@@ -9,7 +9,7 @@ The course has four parts. You start by installing atomate2 on your laptop, and 
 <table>
 <tr>
 <td width="48%" valign="top">
-<a href="https://youtu.be/FqRqsFWf8Dw"><img src="https://img.youtube.com/vi/FqRqsFWf8Dw/maxresdefault.jpg" alt="Part 1 video: Install and run locally"></a>
+<a href="https://youtu.be/FqRqsFWf8Dw"><img width="420" src="readme_images/part1.png" alt="Part 1 video: Install and run locally"></a>
 </td>
 <td valign="top">
 <h3>Part 1: Install and run locally</h3>
@@ -22,7 +22,7 @@ The course has four parts. You start by installing atomate2 on your laptop, and 
 </tr>
 <tr>
 <td valign="top">
-<a href="https://youtu.be/ld3wV_Ms3BM"><img src="https://img.youtube.com/vi/ld3wV_Ms3BM/maxresdefault.jpg" alt="Part 2 video: MongoDB and high-throughput"></a>
+<a href="https://youtu.be/ld3wV_Ms3BM"><img width="420" src="readme_images/part2.png" alt="Part 2 video: MongoDB and high-throughput"></a>
 </td>
 <td valign="top">
 <h3>Part 2: MongoDB and high-throughput</h3>
@@ -35,7 +35,7 @@ The course has four parts. You start by installing atomate2 on your laptop, and 
 </tr>
 <tr>
 <td valign="top">
-<a href="https://youtu.be/dRknShlZtMQ"><img src="https://img.youtube.com/vi/dRknShlZtMQ/maxresdefault.jpg" alt="Part 3 video: Workflow management with jobflow-remote"></a>
+<a href="https://youtu.be/dRknShlZtMQ"><img width="420" src="readme_images/part3.png" alt="Part 3 video: Workflow management with jobflow-remote"></a>
 </td>
 <td valign="top">
 <h3>Part 3: Workflow management with jobflow-remote</h3>
@@ -49,7 +49,7 @@ The course has four parts. You start by installing atomate2 on your laptop, and 
 </tr>
 <tr>
 <td valign="top">
-<a href="https://youtu.be/Ql1QbM3_81o"><img src="https://img.youtube.com/vi/Ql1QbM3_81o/maxresdefault.jpg" alt="Part 4 video: Running on a supercomputer"></a>
+<a href="https://youtu.be/Ql1QbM3_81o"><img width="420" src="readme_images/part4.png" alt="Part 4 video: Running on a supercomputer"></a>
 </td>
 <td valign="top">
 <h3>Part 4: Running on a supercomputer (MLIP &amp; DFT jobs)</h3>
