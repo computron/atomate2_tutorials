@@ -1,0 +1,44 @@
+# jobflow-remote project file after Part 4, Step 2: one MLIP worker on the supercomputer.
+# Lives on YOUR machine at ~/.jfremote/jfr_hpc.yaml. Change the values marked "yours".
+# Keep "#" comments out of the pre_run lines: `jf project check` joins them into one line.
+name: jfr_hpc
+workers:
+  hpc_cpu:
+    type: remote                     # the runner reaches this worker over SSH
+    host: perlmutter.nersc.gov       # yours: the supercomputer's login address
+    user: yourname                   # yours: your username there
+    interactive_login: true          # ask for your password when the runner starts
+    scheduler_type: slurm            # submit each job to the SLURM queue
+    work_dir: /pscratch/sd/y/yourname/jfr_hpc_run   # yours: the path printed in Step 1
+    pre_run: |                       # shell lines that run before every job; no comments inside
+      source ~/atomate2_env/bin/activate
+      export OMP_NUM_THREADS=16
+    resources:                       # the #SBATCH options of every job
+      account: m1234                 # yours: the allocation to charge
+      time: "00:30:00"               # walltime of each job
+      nodes: 1
+      cpus_per_task: 32              # Perlmutter: 32 hardware threads = 16 physical cores
+      qos: debug                     # Perlmutter: a queue for short test jobs that start quickly
+      constraint: cpu                # Perlmutter: CPU nodes
+    max_jobs: 20                     # at most 20 of our jobs in the SLURM queue at once
+queue:
+  store:
+    type: MongoStore
+    host: localhost
+    port: 27017
+    database: jfr_hpc_queuestore
+    collection_name: jobs
+jobstore:
+  docs_store:
+    type: MongoStore
+    host: localhost
+    port: 27017
+    database: jfr_hpc_jobstore
+    collection_name: output
+  additional_stores:
+    data:
+      type: GridFSStore
+      host: localhost
+      port: 27017
+      database: jfr_hpc_jobstore
+      collection_name: output_blobs
